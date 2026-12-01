@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>شرکت پترو پلیمر دنا | پیمانکار ابنیه و راه‌سازی (شماره ثبت: ۱۲۳۱۱)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root {
+--primary: #002D9C;
+--primary-dark: #001c66;
+--primary-light: #eef2ff;
+--bg-page: #f8fafc;
+--bg-card: #ffffff;
+--text-main: #0f172a;
+--text-muted: #475569;
+--border: #e2e8f0;
+--success: #0f766e;
+--radius: 16px;
+--shadow: 0 10px 30px -10px rgba(0, 45, 156, 0.12);
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Vazirmatn', sans-serif;
+background-color: var(--bg-page);
+color: var(--text-main);
+line-height: 1.75;
+direction: rtl;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+button, input, select, textarea {
+font-family: inherit;
+}
+
+.container {
+width: 100%;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+/* Top Bar */
+.topbar {
+background: var(--primary-dark);
+color: #fff;
+font-size: 0.85rem;
+padding: 8px 0;
+}
+
+.topbar-inner {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+}
+
+.topbar-group {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 16px;
+}
+
+.topbar-link {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+color: #e2e8f0;
+transition: color 0.2s;
+}
+
+.topbar-link:hover {
+color: #fff;
+}
+
+/* Header */
+header.site-header {
+position: sticky;
+top: 0;
+z-index: 100;
+background: rgba(255, 255, 255, 0.96);
+backdrop-filter: blur(10px);
+border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+display: flex;
+align-items: center;
+justify-content: space-between;
+min-height: 76px;
+gap: 16px;
+}
+
+.brand-box {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.logo-crop {
+width: 54px;
+height: 54px;
+border-radius: 12px;
+overflow: hidden;
+border: 1px solid var(--border);
+background: #f5f5f5;
+flex-shrink: 0;
+}
+
+.logo-crop img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center 44%;
+transform: scale(1.45);
+display: block;
+}
+
+.brand-titles h1 {
+font-size: 1.05rem;
+font-weight: 800;
+color: var(--primary);
+line-height: 1.3;
+}
+
+.brand-titles span {
+font-size: 0.78rem;
+color: var(--text-muted);
+display: block;
+}
+
+nav.desktop-nav {
+display: flex;
+align-items: center;
+gap: 22px;
+}
+
+nav.desktop-nav a {
+font-size: 0.92rem;
+font-weight: 600;
+color: var(--text-main);
+transition: color 0.2s;
+}
+
+nav.desktop-nav a:hover {
+color: var(--primary);
+}
+
+.header-actions {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+padding: 10px 18px;
+border-radius: 10px;
+font-weight: 600;
+font-size: 0.9rem;
+border: none;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.btn-primary {
+background: var(--primary);
+color: #fff;
+}
+
+.btn-primary:hover {
+background: var(--primary-dark);
+}
+
+.btn-outline {
+background: #fff;
+color: var(--primary);
+border: 1px solid var(--primary);
+}
+
+.btn-outline:hover {
+background: var(--primary-light);
+}
+
+.btn-sm {
+padding: 6px 12px;
+font-size: 0.8rem;
+border-radius: 8px;
+}
+
+.menu-toggle {
+display: none;
+background: var(--primary-light);
+color: var(--primary);
+border: none;
+width: 42px;
+height: 42px;
+border-radius: 10px;
+font-size: 1.3rem;
+cursor: pointer;
+}
+
+.mobile-menu {
+display: none;
+background: #fff;
+border-bottom: 1px solid var(--border);
+padding: 16px 20px;
+}
+
+.mobile-menu.open {
+display: block;
+}
+
+.mobile-menu a {
+display: block;
+padding: 10px 0;
+border-bottom: 1px solid #f1f5f9;
+font-weight: 600;
+}
+
+/* Hero */
+.hero {
+padding: 48px 0 56px;
+background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+border-bottom: 1px solid var(--border);
+}
+
+.hero-grid {
+display: grid;
+grid-template-columns: 1.35fr 0.85fr;
+gap: 32px;
+align-items: center;
+}
+
+.badge {
+display: inline-block;
+background: #fff;
+color: var(--primary);
+border: 1px solid #cbd5e1;
+padding: 6px 14px;
+border-radius: 999px;
+font-size: 0.82rem;
+font-weight: 700;
+margin-bottom: 14px;
+}
+
+.hero h2 {
+font-size: clamp(1.65rem, 3.2vw, 2.45rem);
+font-weight: 800;
+color: var(--text-main);
+line-height: 1.35;
+margin-bottom: 16px;
+}
+
+.hero h2 span {
+color: var(--primary);
+}
+
+.hero p {
+color: var(--text-muted);
+font-size: 1rem;
+margin-bottom: 24px;
+}
+
+.hero-buttons {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+margin-bottom: 28px;
+}
+
+.stats-row {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 14px;
+}
+
+.stat-box {
+background: #fff;
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 14px;
+text-align: center;
+}
+
+.stat-num {
+font-size: 1.25rem;
+font-weight: 800;
+color: var(--primary);
+}
+
+.stat-label {
+font-size: 0.8rem;
+color: var(--text-muted);
+}
+
+.hero-card {
+background: #fff;
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 24px;
+box-shadow: var(--shadow);
+text-align: center;
+}
+
+.hero-logo-frame {
+width: 170px;
+height: 170px;
+margin: 0 auto 16px;
+border-radius: 20px;
+overflow: hidden;
+border: 1px solid var(--border);
+background: #f5f5f5;
+}
+
+.hero-logo-frame img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center 44%;
+transform: scale(1.42);
+}
+
+.hero-card h3 {
+font-size: 1.15rem;
+color: var(--primary);
+font-weight: 800;
+margin-bottom: 6px;
+}
+
+.hero-card p {
+font-size: 0.88rem;
+margin-bottom: 14px;
+}
+
+/* Sections */
+section.page-section {
+padding: 64px 0;
+}
+
+.section-head {
+text-align: center;
+max-width: 680px;
+margin: 0 auto 40px;
+}
+
+.section-head h2 {
+font-size: 1.7rem;
+font-weight: 800;
+color: var(--text-main);
+margin-bottom: 10px;
+}
+
+.section-head p {
+color: var(--text-muted);
+font-size: 0.95rem;
+}
+
+.cards-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+}
+
+.card {
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 24px;
+box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+transform: translateY(-3px);
+box-shadow: var(--shadow);
+}
+
+.card h3 {
+font-size: 1.1rem;
+font-weight: 700;
+color: var(--primary);
+margin-bottom: 10px;
+}
+
+.card p {
+color: var(--text-muted);
+font-size: 0.92rem;
+}
+
+/* Filter Tabs */
+.filter-bar {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px;
+margin-bottom: 28px;
+}
+
+.filter-btn {
+padding: 8px 18px;
+border-radius: 999px;
+border: 1px solid var(--border);
+background: #fff;
+color: var(--text-main);
+font-weight: 600;
+font-size: 0.88rem;
+cursor: pointer;
+}
+
+.filter-btn.active {
+background: var(--primary);
+color: #fff;
+border-color: var(--primary);
+}
+
+.project-meta {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 16px;
+padding-top: 12px;
+border-top: 1px solid #f1f5f9;
+font-size: 0.82rem;
+color: var(--text-muted);
+}
+
+.link-btn {
+background: none;
+border: none;
+color: var(--primary);
+font-weight: 700;
+font-size: 0.86rem;
+cursor: pointer;
+}
+
+/* Process */
+.steps-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 18px;
+}
+
+.step-item {
+background: #fff;
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 20px;
+}
+
+.step-num {
+width: 34px;
+height: 34px;
+border-radius: 50%;
+background: var(--primary);
+color: #fff;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 800;
+font-size: 0.9rem;
+margin-bottom: 12px;
+}
+
+/* Contact & Form */
+.contact-grid {
+display: grid;
+grid-template-columns: 1fr 1.15fr;
+gap: 28px;
+}
+
+.info-row {
+padding: 14px 0;
+border-bottom: 1px solid #f1f5f9;
+}
+
+.info-row:last-child {
+border-bottom: none;
+}
+
+.info-label {
+font-size: 0.82rem;
+color: var(--text-muted);
+margin-bottom: 4px;
+}
+
+.info-value {
+font-weight: 700;
+color: var(--text-main);
+font-size: 0.95rem;
+}
+
+.info-actions {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin-top: 8px;
+}
+
+.form-group {
+margin-bottom: 14px;
+}
+
+.form-group label {
+display: block;
+font-size: 0.88rem;
+font-weight: 600;
+margin-bottom: 6px;
+}
+
+.form-control {
+width: 100%;
+padding: 10px 14px;
+border: 1px solid #cbd5e1;
+border-radius: 10px;
+font-size: 0.92rem;
+background: #fff;
+}
+
+.form-control:focus {
+outline: none;
+border-color: var(--primary);
+}
+
+.alert-success {
+display: none;
+margin-top: 14px;
+padding: 14px;
+border-radius: 10px;
+background: #ecfdf5;
+color: var(--success);
+border: 1px solid #a7f3d0;
+font-size: 0.9rem;
+font-weight: 600;
+}
+
+/* Footer */
+footer.site-footer {
+background: var(--primary-dark);
+color: #e2e8f0;
+padding: 44px 0 24px;
+margin-top: 32px;
+}
+
+.footer-grid {
+display: grid;
+grid-template-columns: 1.3fr 1fr 1fr;
+gap: 28px;
+padding-bottom: 28px;
+border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-logo-box {
+width: 72px;
+height: 72px;
+border-radius: 14px;
+overflow: hidden;
+background: #f5f5f5;
+margin-bottom: 12px;
+}
+
+.footer-logo-box img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center 44%;
+transform: scale(1.42);
+}
+
+.footer-bottom {
+padding-top: 18px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 12px;
+font-size: 0.84rem;
+color: #cbd5e1;
+}
+
+/* Modal */
+.modal-backdrop {
+position: fixed;
+inset: 0;
+background: rgba(15, 23, 42, 0.55);
+display: none;
+align-items: center;
+justify-content: center;
+z-index: 200;
+padding: 16px;
+}
+
+.modal-backdrop.open {
+display: flex;
+}
+
+.modal-card {
+background: #fff;
+border-radius: var(--radius);
+max-width: 520px;
+width: 100%;
+padding: 24px;
+box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Live Editor Bar */
+.editor-bar {
+display: none;
+position: fixed;
+bottom: 16px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 150;
+background: #0f172a;
+color: #fff;
+padding: 10px 16px;
+border-radius: 14px;
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+max-width: 95vw;
+}
+
+.editor-bar.active {
+display: flex;
+}
+
+.toast {
+position: fixed;
+top: 20px;
+left: 20px;
+z-index: 300;
+background: var(--primary);
+color: #fff;
+padding: 10px 16px;
+border-radius: 10px;
+font-size: 0.85rem;
+font-weight: 600;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.25s;
+}
+
+.toast.show {
+opacity: 1;
+}
+
+@media (max-width: 900px) {
+.hero-grid,
+.cards-grid,
+.steps-grid,
+.contact-grid,
+.footer-grid {
+grid-template-columns: 1fr;
+}
+
+nav.desktop-nav,
+.header-actions .btn-outline {
+display: none;
+}
+
+.menu-toggle {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="toast" id="toastBox">کپی شد</div>
+
+<!-- Top Bar -->
+<div class="topbar">
+<div class="container topbar-inner">
+<div class="topbar-group">
+<span>شرکت پترو پلیمر دنا | شماره ثبت: ۱۲۳۱۱</span>
+<a class="topbar-link" href="tel:+989176608363">تماس: ۰۹۱۷۶۶۰۸۳۶۳</a>
+<a class="topbar-link" href="mailto:14033513215@iran.ir">ایمیل: 14033513215@iran.ir</a>
+</div>
+<div class="topbar-group">
+<span>یاسوج، بنسنجان، بلوار شهید رضایی، خیابان ویلا</span>
+</div>
+</div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+<div class="container header-inner">
+<a href="#top" class="brand-box">
+<div class="logo-crop">
+<img src="1000238001.jpg" alt="لوگوی شرکت پترو پلیمر دنا" class="company-logo-img" />
+</div>
+<div class="brand-titles">
+<h1 data-editable="true">شرکت پترو پلیمر دنا</h1>
+<span data-editable="true">پیمانکار ابنیه و راه‌سازی • ثبت ۱۲۳۱۱</span>
+</div>
+</a>
+
+<nav class="desktop-nav">
+<a href="#services">خدمات ما</a>
+<a href="#projects">نمونه پروژه‌ها</a>
+<a href="#process">روند اجرا</a>
+<a href="#contact">تماس و استعلام</a>
+</nav>
+
+<div class="header-actions">
+<a href="tel:+989176608363" class="btn btn-outline">تماس سریع</a>
+<a href="#contact" class="btn btn-primary">درخواست استعلام</a>
+<button class="menu-toggle" id="menuToggleBtn" aria-label="منو">☰</button>
+</div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+<a href="#services" onclick="closeMobileMenu()">خدمات ما</a>
+<a href="#projects" onclick="closeMobileMenu()">نمونه پروژه‌ها</a>
+<a href="#process" onclick="closeMobileMenu()">روند اجرا</a>
+<a href="#contact" onclick="closeMobileMenu()">تماس و استعلام</a>
+<a href="tel:+989176608363">تماس مستقیم: ۰۹۱۷۶۶۰۸۳۶۳</a>
+</div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+<div class="container hero-grid">
+<div>
+<div class="badge" data-editable="true">پیمانکاری تخصصی ابنیه، راه‌سازی و زیرساخت</div>
+<h2 data-editable="true">اجرای دقیق پروژه‌های <span>ابنیه و راه‌سازی</span> با استاندارد مهندسی</h2>
+<p data-editable="true">
+شرکت پترو پلیمر دنا با تکیه بر دانش فنی، مدیریت اجرایی منظم و بهره‌گیری از نیروی متخصص و ماشین‌آلات مناسب، آماده اجرای پروژه‌های ساختمانی، ابنیه فنی، راه‌سازی، بهسازی معابر و عملیات عمرانی در یاسوج و مناطق همجوار است.
+</p>
+
+<div class="hero-buttons">
+<a href="#contact" class="btn btn-primary">ثبت درخواست برآورد و استعلام</a>
+<a href="#projects" class="btn btn-outline">مشاهده پروژه‌ها</a>
+</div>
+
+<div class="stats-row">
+<div class="stat-box">
+<div class="stat-num" data-editable="true">۱۲۳۱۱</div>
+<div class="stat-label" data-editable="true">شماره ثبت شرکت</div>
+</div>
+<div class="stat-box">
+<div class="stat-num" data-editable="true">ابنیه و راه</div>
+<div class="stat-label" data-editable="true">حوزه فعالیت اصلی</div>
+</div>
+<div class="stat-box">
+<div class="stat-num" data-editable="true">یاسوج</div>
+<div class="stat-label" data-editable="true">دفتر مرکزی</div>
+</div>
+</div>
+</div>
+
+<div class="hero-card">
+<div class="hero-logo-frame">
+<img src="1000238001.jpg" alt="نشان تجاری پترو پلیمر دنا" class="company-logo-img" />
+</div>
+<h3 data-editable="true">پترو پلیمر دنا</h3>
+<p data-editable="true">PETRO POLYMER DENA • شماره ثبت: ۱۲۳۱۱</p>
+<div style="display:flex; flex-direction:column; gap:8px; text-align:right; font-size:0.88rem; color:var(--text-muted);">
+<div><strong>تلفن:</strong> <span dir="ltr">09176608363</span></div>
+<div><strong>ایمیل:</strong> <span dir="ltr">14033513215@iran.ir</span></div>
+<div><strong>کد پستی:</strong> ۷۵۹۱۶۱۵۵۰۳</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section class="page-section" id="services">
+<div class="container">
+<div class="section-head">
+<h2 data-editable="true">خدمات تخصصی شرکت</h2>
+<p data-editable="true">پوشش کامل مراحل اجرایی از خاک‌برداری و زیرسازی تا تحویل نهایی پروژه‌های عمرانی</p>
+</div>
+
+<div class="cards-grid">
+<div class="card">
+<h3 data-editable="true">احداث و تکمیل ابنیه</h3>
+<p data-editable="true">اجرای اسکلت، سفت‌کاری، نازک‌کاری، محوطه‌سازی و ساخت فضاهای اداری، خدماتی و پشتیبانی با رعایت مقررات ملی ساختمان.</p>
+</div>
+<div class="card">
+<h3 data-editable="true">راه‌سازی و بهسازی معابر</h3>
+<p data-editable="true">خاک‌برداری، خاک‌ریزی با مصالح استاندارد، زیرسازی، جدول‌گذاری، آسفالت‌ریزی و بهسازی راه‌های دسترسی و معابر شهری و بین‌شهری.</p>
+</div>
+<div class="card">
+<h3 data-editable="true">امور زیربنایی و نگهداری</h3>
+<p data-editable="true">اجرای کانال و ابنیه هدایت آب‌های سطحی، لایروبی، دیوارچینی، نگهداری دوره‌ای پروژه‌ها و پشتیبانی فنی کارگاه.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects -->
+<section class="page-section" id="projects" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+<div class="container">
+<div class="section-head">
+<h2 data-editable="true">نمونه پروژه‌ها و سوابق اجرایی</h2>
+<p data-editable="true">دسته‌بندی فعالیت‌ها در بخش ابنیه، راه‌سازی و زیرساخت‌های عمرانی</p>
+</div>
+
+<div class="filter-bar">
+<button class="filter-btn active" data-filter="all">همه موارد</button>
+<button class="filter-btn" data-filter="road">راه‌سازی و معابر</button>
+<button class="filter-btn" data-filter="building">ابنیه و ساختمان</button>
+<button class="filter-btn" data-filter="infra">زیرساخت و نگهداری</button>
+</div>
+
+<div class="cards-grid" id="projectsGrid">
+<div class="card project-card" data-cat="road">
+<h3 data-editable="true">بهسازی و جدول‌گذاری محورهای دسترسی</h3>
+<p data-editable="true">اجرای عملیات زیرسازی، اصلاح شیب، ترمیم جداول و ساماندهی مسیرهای تردد با کنترل کیفیت مرحله‌به‌مرحله.</p>
+<div class="project-meta">
+<span>بخش: راه‌سازی</span>
+<button class="link-btn" onclick="openProjectModal('بهسازی و جدول‌گذاری محورهای دسترسی', 'بخش راه‌سازی و معابر', 'شامل آماده‌سازی بستر، اجرای مصالح سنگی، جدول‌گذاری بتنی و ایمن‌سازی حاشیه مسیر مطابق مشخصات فنی پیمان.')">جزئیات بیشتر</button>
+</div>
+</div>
+
+<div class="card project-card" data-cat="building">
+<h3 data-editable="true">اجرا و تکمیل ابنیه فنی و اداری</h3>
+<p data-editable="true">مدیریت کارگاه، اجرای سازه، دیوارچینی، پوشش‌های داخلی و خارجی و تحویل اصولی بناهای اداری و کارگاهی.</p>
+<div class="project-meta">
+<span>بخش: ابنیه</span>
+<button class="link-btn" onclick="openProjectModal('اجرا و تکمیل ابنیه فنی و اداری', 'بخش ابنیه و ساختمان', 'اجرای کامل مراحل سازه‌ای، تاسیسات و نازک‌کاری با برنامه‌ریزی زمانی دقیق و صورت‌وضعیت شفاف.')">جزئیات بیشتر</button>
+</div>
+</div>
+
+<div class="card project-card" data-cat="infra">
+<h3 data-editable="true">لایروبی، هدایت آب و نگهداری مسیر</h3>
+<p data-editable="true">پاکسازی و بازگشایی مسیرهای انتقال آب، مقاوم‌سازی دیواره‌ها و انجام عملیات نگهداری جهت افزایش دوام بهره‌برداری.</p>
+<div class="project-meta">
+<span>بخش: زیرساخت</span>
+<button class="link-btn" onclick="openProjectModal('لایروبی، هدایت آب و نگهداری مسیر', 'بخش زیرساخت و نگهداری', 'کاهش خطر آبگرفتگی و فرسایش معابر از طریق لایروبی اصولی، تثبیت بستر و پایش مستمر وضعیت مسیر.')">جزئیات بیشتر</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Process -->
+<section class="page-section" id="process">
+<div class="container">
+<div class="section-head">
+<h2 data-editable="true">روند اجرای پروژه</h2>
+<p data-editable="true">ساختار منظم کاری از بررسی اولیه تا تحویل نهایی</p>
+</div>
+
+<div class="steps-grid">
+<div class="step-item">
+<div class="step-num">۱</div>
+<h3 style="font-size:1rem; margin-bottom:6px;" data-editable="true">بازدید و بررسی فنی</h3>
+<p style="font-size:0.88rem; color:var(--text-muted);" data-editable="true">ارزیابی محل پروژه، شرایط دسترسی، احجام کاری و نیازمندی‌های اجرایی.</p>
+</div>
+<div class="step-item">
+<div class="step-num">۲</div>
+<h3 style="font-size:1rem; margin-bottom:6px;" data-editable="true">برآورد و زمان‌بندی</h3>
+<p style="font-size:0.88rem; color:var(--text-muted);" data-editable="true">تهیه برآورد هزینه، تامین مصالح و تدوین برنامه زمان‌بندی واقع‌بینانه.</p>
+</div>
+<div class="step-item">
+<div class="step-num">۳</div>
+<h3 style="font-size:1rem; margin-bottom:6px;" data-editable="true">اجرا و کنترل کیفیت</h3>
+<p style="font-size:0.88rem; color:var(--text-muted);" data-editable="true">استقرار تیم اجرایی و ماشین‌آلات و نظارت مستمر بر کیفیت مصالح و اجرا.</p>
+</div>
+<div class="step-item">
+<div class="step-num">۴</div>
+<h3 style="font-size:1rem; margin-bottom:6px;" data-editable="true">تحویل و پشتیبانی</h3>
+<p style="font-size:0.88rem; color:var(--text-muted);" data-editable="true">تکمیل مستندات، تحویل اصولی پروژه به کارفرما و ارائه پشتیبانی لازم.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact & Inquiry -->
+<section class="page-section" id="contact" style="background:#fff; border-top:1px solid var(--border);">
+<div class="container">
+<div class="section-head">
+<h2 data-editable="true">ارتباط با ما و استعلام پروژه</h2>
+<p data-editable="true">برای دریافت مشاوره، برآورد هزینه یا همکاری پیمانکاری با ما در ارتباط باشید</p>
+</div>
+
+<div class="contact-grid">
+<div class="card">
+<h3 style="margin-bottom:14px;">اطلاعات تماس و نشانی دفتر</h3>
+
+<div class="info-row">
+<div class="info-label">شماره تماس مستقیم</div>
+<div class="info-value" dir="ltr">09176608363</div>
+<div class="info-actions">
+<a href="tel:+989176608363" class="btn btn-primary btn-sm">تماس تلفنی</a>
+<button type="button" class="btn btn-outline btn-sm" onclick="copyText('09176608363', 'شماره تماس کپی شد')">کپی شماره</button>
+</div>
+</div>
+
+<div class="info-row">
+<div class="info-label">پست الکترونیک رسمی</div>
+<div class="info-value" dir="ltr">14033513215@iran.ir</div>
+<div class="info-actions">
+<a href="mailto:14033513215@iran.ir" class="btn btn-outline btn-sm">ارسال ایمیل</a>
+<button type="button" class="btn btn-outline btn-sm" onclick="copyText('14033513215@iran.ir', 'ایمیل کپی شد')">کپی ایمیل</button>
+</div>
+</div>
+
+<div class="info-row">
+<div class="info-label">نشانی دفتر مرکزی</div>
+<div class="info-value" data-editable="true">یاسوج، بنسنجان، بلوار شهید رضایی، خیابان ویلا</div>
+<div class="info-actions">
+<button type="button" class="btn btn-outline btn-sm" onclick="copyText('یاسوج، بنسنجان، بلوار شهید رضایی، خیابان ویلا', 'نشانی کپی شد')">کپی نشانی</button>
+</div>
+</div>
+
+<div class="info-row">
+<div class="info-label">کد پستی و شماره ثبت</div>
+<div class="info-value" data-editable="true">کد پستی: ۷۵۹۱۶۱۵۵۰۳ | شماره ثبت: ۱۲۳۱۱</div>
+<div class="info-actions">
+<button type="button" class="btn btn-outline btn-sm" onclick="copyText('7591615503', 'کد پستی کپی شد')">کپی کد پستی</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="margin-bottom:14px;">فرم درخواست استعلام و برآورد</h3>
+<form id="inquiryForm">
+<div class="form-group">
+<label for="fullName">نام و نام خانوادگی / نام سازمان *</label>
+<input type="text" id="fullName" class="form-control" required placeholder="مثال: مهندس رضایی" />
+</div>
+
+<div class="form-group">
+<label for="phoneInput">شماره تماس *</label>
+<input type="tel" id="phoneInput" class="form-control" required placeholder="09xxxxxxxxx" />
+</div>
+
+<div class="form-group">
+<label for="projectType">نوع پروژه</label>
+<select id="projectType" class="form-control">
+<option value="ابنیه و ساختمان">ابنیه و ساختمان</option>
+<option value="راه‌سازی و معابر">راه‌سازی و معابر</option>
+<option value="زیرساخت و نگهداری">زیرساخت و نگهداری</option>
+<option value="سایر موارد عمرانی">سایر موارد عمرانی</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="detailsInput">شرح مختصر پروژه، موقعیت و بازه زمانی</label>
+<textarea id="detailsInput" rows="4" class="form-control" placeholder="توضیحات پروژه خود را بنویسید..."></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary" style="width:100%;">ثبت درخواست استعلام</button>
+
+<div class="alert-success" id="formSuccessBox">
+درخواست شما ثبت شد. برای پیگیری سریع‌تر می‌توانید مستقیماً با شماره <strong>09176608363</strong> تماس بگیرید یا به ایمیل <strong>14033513215@iran.ir</strong> پیام ارسال کنید.
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="footer-logo-box">
+<img src="1000238001.jpg" alt="لوگوی پترو پلیمر دنا" class="company-logo-img" />
+</div>
+<h3 style="color:#fff; margin-bottom:8px;" data-editable="true">شرکت پترو پلیمر دنا</h3>
+<p style="font-size:0.88rem; color:#cbd5e1;" data-editable="true">
+پیمانکار تخصصی ابنیه و راه‌سازی • شماره ثبت: ۱۲۳۱۱
+</p>
+</div>
+
+<div>
+<h4 style="color:#fff; margin-bottom:12px;">دسترسی سریع</h4>
+<div style="display:flex; flex-direction:column; gap:8px; font-size:0.9rem;">
+<a href="#services">خدمات ما</a>
+<a href="#projects">نمونه پروژه‌ها</a>
+<a href="#process">روند اجرا</a>
+<a href="#contact">تماس و استعلام</a>
+</div>
+</div>
+
+<div>
+<h4 style="color:#fff; margin-bottom:12px;">اطلاعات رسمی</h4>
+<div style="display:flex; flex-direction:column; gap:8px; font-size:0.88rem; color:#e2e8f0;">
+<div>تلفن: <span dir="ltr">09176608363</span></div>
+<div>ایمیل: <span dir="ltr">14033513215@iran.ir</span></div>
+<div>کد پستی: ۷۵۹۱۶۱۵۵۰۳</div>
+<div>یاسوج، بنسنجان، بلوار شهید رضایی، خیابان ویلا</div>
+</div>
+</div>
+</div>
+
+<div class="footer-bottom">
+<span>© تمامی حقوق متعلق به شرکت پترو پلیمر دنا (ثبت ۱۲۳۱۱) است.</span>
+<div style="display:flex; gap:8px; flex-wrap:wrap;">
+<button type="button" class="btn btn-outline btn-sm" id="toggleEditBtn">حالت ویرایش زنده محتوا</button>
+<button type="button" class="btn btn-primary btn-sm" id="downloadHtmlBtn">دانلود فایل HTML</button>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Project Modal -->
+<div class="modal-backdrop" id="projectModal">
+<div class="modal-card">
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+<h3 id="modalTitle" style="color:var(--primary); font-size:1.15rem;"></h3>
+<button type="button" onclick="closeProjectModal()" style="background:none; border:none; font-size:1.3rem; cursor:pointer;">✕</button>
+</div>
+<div id="modalCat" style="font-size:0.84rem; color:var(--text-muted); margin-bottom:12px;"></div>
+<p id="modalDesc" style="font-size:0.95rem; color:var(--text-main); margin-bottom:20px;"></p>
+<div style="display:flex; gap:10px; justify-content:flex-end;">
+<button type="button" class="btn btn-outline btn-sm" onclick="closeProjectModal()">بستن</button>
+<a href="#contact" class="btn btn-primary btn-sm" onclick="closeProjectModal()">استعلام این پروژه</a>
+</div>
+</div>
+</div>
+
+<!-- Live Editor Bar -->
+<div class="editor-bar" id="editorBar">
+<span style="font-size:0.84rem;">حالت ویرایش متن فعال است (روی هر متن کلیک و تایپ کنید)</span>
+<label class="btn btn-outline btn-sm" style="cursor:pointer; margin:0;">
+انتخاب فایل لوگو
+<input type="file" id="logoFileInput" accept="image/*" style="display:none;" />
+</label>
+<button type="button" class="btn btn-primary btn-sm" id="saveDownloadBtn">ذخیره و دانلود HTML</button>
+<button type="button" class="btn btn-outline btn-sm" id="exitEditBtn">پایان ویرایش</button>
+</div>
+
+<script>
+const toastBox = document.getElementById('toastBox');
+function showToast(msg) {
+toastBox.textContent = msg;
+toastBox.classList.add('show');
+setTimeout(() => toastBox.classList.remove('show'), 2200);
+}
+
+function copyText(text, msg) {
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+} else {
+fallbackCopy(text, msg);
+}
+}
+
+function fallbackCopy(text, msg) {
+const ta = document.createElement('textarea');
+ta.value = text;
+document.body.appendChild(ta);
+ta.select();
+document.execCommand('copy');
+document.body.removeChild(ta);
+showToast(msg);
+}
+
+// Mobile Menu
+const menuToggleBtn = document.getElementById('menuToggleBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+menuToggleBtn.addEventListener('click', () => {
+mobileMenu.classList.toggle('open');
+});
+function closeMobileMenu() {
+mobileMenu.classList.remove('open');
+}
+
+// Project Filter
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+btn.addEventListener('click', () => {
+filterBtns.forEach(b => b.classList.remove('active'));
+btn.classList.add('active');
+const filter = btn.getAttribute('data-filter');
+projectCards.forEach(card => {
+const cat = card.getAttribute('data-cat');
+card.style.display = (filter === 'all' || filter === cat) ? 'block' : 'none';
+});
+});
+});
+
+// Modal
+const projectModal = document.getElementById('projectModal');
+function openProjectModal(title, cat, desc) {
+document.getElementById('modalTitle').textContent = title;
+document.getElementById('modalCat').textContent = cat;
+document.getElementById('modalDesc').textContent = desc;
+projectModal.classList.add('open');
+}
+function closeProjectModal() {
+projectModal.classList.remove('open');
+}
+projectModal.addEventListener('click', (e) => {
+if (e.target === projectModal) closeProjectModal();
+});
+
+// Inquiry Form
+const inquiryForm = document.getElementById('inquiryForm');
+inquiryForm.addEventListener('submit', (e) => {
+e.preventDefault();
+document.getElementById('formSuccessBox').style.display = 'block';
+showToast('درخواست استعلام ثبت شد');
+});
+
+// Live Editor
+const toggleEditBtn = document.getElementById('toggleEditBtn');
+const exitEditBtn = document.getElementById('exitEditBtn');
+const editorBar = document.getElementById('editorBar');
+const editableEls = document.querySelectorAll('[data-editable="true"]');
+let isEditing = false;
+
+function setEditMode(state) {
+isEditing = state;
+editableEls.forEach(el => {
+el.contentEditable = state ? 'true' : 'false';
+el.style.outline = state ? '2px dashed #002D9C' : 'none';
+el.style.outlineOffset = state ? '3px' : '0';
+});
+editorBar.classList.toggle('active', state);
+showToast(state ? 'حالت ویرایش زنده فعال شد' : 'حالت ویرایش غیرفعال شد');
+}
+
+toggleEditBtn.addEventListener('click', () => setEditMode(!isEditing));
+exitEditBtn.addEventListener('click', () => setEditMode(false));
+
+// Local Logo Preview in Editor
+const logoFileInput = document.getElementById('logoFileInput');
+logoFileInput.addEventListener('change', (e) => {
+const file = e.target.files[0];
+if (!file) return;
+const reader = new FileReader();
+reader.onload = (ev) => {
+document.querySelectorAll('.company-logo-img').forEach(img => {
+img.src = ev.target.result;
+});
+showToast('تصویر لوگو به‌روزرسانی شد');
+};
+reader.readAsDataURL(file);
+});
+
+// Download HTML
+function downloadSiteHtml() {
+const wasEditing = isEditing;
+if (wasEditing) setEditMode(false);
+const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = 'index.html';
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+URL.revokeObjectURL(url);
+showToast('فایل index.html دانلود شد');
+}
+
+document.getElementById('downloadHtmlBtn').addEventListener('click', downloadSiteHtml);
+document.getElementById('saveDownloadBtn').addEventListener('click', downloadSiteHtml);
+</script>
+</body>
+</html>
